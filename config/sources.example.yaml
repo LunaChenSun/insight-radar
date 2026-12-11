@@ -1,0 +1,37 @@
+# 复制需要新增的公开来源到 sources.yaml。只接入允许公开读取的内容。
+# 建议补齐三个可选字段：publisherGroup（独立信源组，同一媒体集团各频道归并）、
+# category（栏目分类）、sourceWeight（0.5–1.5，官方/政务来源较高，聚合/娱乐较低）。
+# 缺省时服务端会填默认值：publisherGroup=来源 id、category=综合新闻、sourceWeight=1.0。
+sources:
+  - id: example-rss
+    name: 示例 RSS（请替换）
+    adapter: rss
+    type: rss
+    url: https://example.com/feed.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: false
+    intervalMinutes: 10
+    requestTimeoutMs: 15000
+    maxResponseBytes: 5000000
+    publisherGroup: example-group
+    category: 综合新闻
+    sourceWeight: 1.0
+  - id: example-html
+    name: 示例公开网页（请替换并确认站点条款）
+    adapter: html
+    type: html
+    url: https://example.com/news
+    platform: 新闻网站
+    region: unknown
+    enabled: false
+    intervalMinutes: 15
+    publisherGroup: example-group
+    category: 综合新闻
+    sourceWeight: 1.0
+    selectors:
+      item: article
+      title: h2
+      link: a
+      summary: p
+      content: article

@@ -1,0 +1,38 @@
+# 本地私有/自定义数据源扩展模板（默认被 .gitignore 忽略，不会上传至 GitHub）
+# 使用方法：
+#   1. 复制本文件为 config/sources.local.yaml
+#   2. 在下方追加新的公开/内部来源，或按相同 id 覆盖 config/sources.yaml 中的启停/频率/权重
+#   3. 重启服务或运行 npm run collect:once 即可生效
+#
+# 注意：
+#   - 严禁把任何带凭据的链接或私有地址提交到 config/sources.yaml
+#   - 官方 API 凭据请放入 .env.local，不要明文写在 YAML 中
+
+sources:
+  # 示例 1：覆盖默认来源的采集频率或启停状态（仅需填写要覆盖的字段时，请保留完整必填字段）
+  # - id: chinanews-scroll
+  #   name: 中国新闻网 · 即时新闻
+  #   adapter: rss
+  #   type: rss
+  #   url: https://www.chinanews.com.cn/rss/scroll-news.xml
+  #   platform: 新闻网站
+  #   region: unknown
+  #   enabled: true
+  #   intervalMinutes: 10
+  #   publisherGroup: chinanews
+  #   category: 综合新闻
+  #   sourceWeight: 1
+
+  # 示例 2：新增仅在本地生效的数据源
+  # - id: local-custom-rss
+  #   name: 本地补充信源
+  #   adapter: rss
+  #   type: rss
+  #   url: https://example.com/custom-feed.xml
+  #   platform: 行业媒体
+  #   region: unknown
+  #   enabled: false
+  #   intervalMinutes: 15
+  #   publisherGroup: local-custom
+  #   category: 科技
+  #   sourceWeight: 1

@@ -1,0 +1,283 @@
+# 公开来源配置。新增来源只允许使用已验证 200/XML 的公开 RSS 地址，禁止伪造数据。
+# publisherGroup：独立信源组，同一媒体集团各频道归并到同一组（热度按组统计来源广度）。
+# category：栏目分类。sourceWeight：0.5–1.5，官方/政务来源较高，聚合/娱乐类较低。
+sources:
+  # ---- 中国新闻网（chinanews）----
+  - id: chinanews-scroll
+    name: 中国新闻网 · 即时新闻
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/scroll-news.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 5
+    publisherGroup: chinanews
+    category: 综合新闻
+    sourceWeight: 1
+  - id: chinanews-society
+    name: 中国新闻网 · 社会
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/society.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 10
+    publisherGroup: chinanews
+    category: 社会民生
+    sourceWeight: 1
+  - id: chinanews-finance
+    name: 中国新闻网 · 财经
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/finance.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 15
+    publisherGroup: chinanews
+    category: 财经
+    sourceWeight: 1
+  - id: chinanews-world
+    name: 中国新闻网 · 国际
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/world.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 15
+    publisherGroup: chinanews
+    category: 国际
+    sourceWeight: 1
+  - id: chinanews-it
+    name: 中国新闻网 · IT
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/it.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 20
+    publisherGroup: chinanews
+    category: 科技
+    sourceWeight: 1
+  - id: chinanews-health
+    name: 中国新闻网 · 健康
+    adapter: rss
+    type: rss
+    url: https://www.chinanews.com.cn/rss/health.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 30
+    publisherGroup: chinanews
+    category: 健康
+    sourceWeight: 1
+  # ---- 新浪（sina）----
+  - id: sina-china
+    name: 新浪新闻 · 国内
+    adapter: rss
+    type: rss
+    url: https://rss.sina.com.cn/news/china/focus15.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 10
+    publisherGroup: sina
+    category: 综合新闻
+    sourceWeight: 0.9
+  - id: sina-tech
+    name: 新浪科技 · 滚动
+    adapter: rss
+    type: rss
+    url: https://rss.sina.com.cn/tech/rollnews.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 15
+    publisherGroup: sina
+    category: 科技
+    sourceWeight: 0.9
+  - id: sina-world
+    name: 新浪新闻 · 国际
+    adapter: rss
+    type: rss
+    url: https://rss.sina.com.cn/news/world/focus15.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 15
+    publisherGroup: sina
+    category: 国际
+    sourceWeight: 0.9
+  # ---- 少数派（sspai）----
+  - id: sspai
+    name: 少数派
+    adapter: rss
+    type: rss
+    url: https://sspai.com/feed
+    platform: 科技媒体
+    region: unknown
+    enabled: true
+    intervalMinutes: 30
+    publisherGroup: sspai
+    category: 科技
+    sourceWeight: 0.9
+  # ---- 人民网（people）----
+  - id: people-politics
+    name: 人民网 · 时政
+    adapter: rss
+    type: rss
+    url: http://www.people.com.cn/rss/politics.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 10
+    publisherGroup: people
+    category: 综合新闻
+    sourceWeight: 1.3
+  - id: people-legal
+    name: 人民网 · 法治
+    adapter: rss
+    type: rss
+    url: http://www.people.com.cn/rss/legal.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 20
+    publisherGroup: people
+    category: 法治
+    sourceWeight: 1.2
+  - id: people-edu
+    name: 人民网 · 教育
+    adapter: rss
+    type: rss
+    url: http://www.people.com.cn/rss/edu.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 20
+    publisherGroup: people
+    category: 教育
+    sourceWeight: 1.1
+  - id: people-env
+    name: 人民网 · 环境
+    adapter: rss
+    type: rss
+    url: http://www.people.com.cn/rss/env.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 30
+    publisherGroup: people
+    category: 环境
+    sourceWeight: 1.1
+  - id: people-opinion
+    name: 人民网 · 观点
+    adapter: rss
+    type: rss
+    url: http://www.people.com.cn/rss/opinion.xml
+    platform: 新闻网站
+    region: unknown
+    enabled: true
+    intervalMinutes: 30
+    publisherGroup: people
+    category: 观点评论
+    sourceWeight: 1
+  # ---- 中国政府网（gov）----
+  - id: gov-pushinfo
+    name: 中国政府网 · 政务信息
+    adapter: rss
+    type: rss
+    url: http://www.gov.cn/pushinfo/v150203/rss.xml
+    platform: 政务网站
+    region: unknown
+    enabled: false
+    intervalMinutes: 15
+    publisherGroup: gov
+    category: 政策公告
+    sourceWeight: 1.5
+  # ---- 钛媒体（tmtpost）----
+  - id: tmtpost
+    name: 钛媒体
+    adapter: rss
+    type: rss
+    url: https://www.tmtpost.com/feed
+    platform: 科技媒体
+    region: unknown
+    enabled: true
+    intervalMinutes: 30
+    publisherGroup: tmtpost
+    category: 财经
+    sourceWeight: 1
+  # ---- 官方 API 扩展点（需授权凭据，未配置/未启用时保持停用，不抓取网页、不生成模拟数据）----
+  - id: weibo-official
+    name: 微博官方接口
+    adapter: weibo
+    type: official_api
+    url: https://weibo.com
+    platform: 社交媒体
+    region: unknown
+    enabled: false
+    requiredEnv:
+      - WEIBO_ACCESS_TOKEN
+    publisherGroup: weibo
+    category: 综合新闻
+    sourceWeight: 0.8
+  - id: wechat-official
+    name: 微信内容接口
+    adapter: wechat
+    type: official_api
+    url: https://weixin.qq.com
+    platform: 社交媒体
+    region: unknown
+    enabled: false
+    requiredEnv:
+      - WECHAT_API_URL
+      - WECHAT_API_TOKEN
+    publisherGroup: wechat
+    category: 综合新闻
+    sourceWeight: 0.8
+  - id: douyin-official
+    name: 抖音开放平台
+    adapter: douyin
+    type: official_api
+    url: https://www.douyin.com
+    platform: 社交媒体
+    region: unknown
+    enabled: false
+    requiredEnv:
+      - DOUYIN_ACCESS_TOKEN
+    publisherGroup: douyin
+    category: 综合新闻
+    sourceWeight: 0.7
+  - id: zhihu-official
+    name: 知乎授权接口
+    adapter: zhihu
+    type: official_api
+    url: https://www.zhihu.com
+    platform: 问答社区
+    region: unknown
+    enabled: false
+    requiredEnv:
+      - ZHIHU_API_URL
+      - ZHIHU_API_TOKEN
+    publisherGroup: zhihu
+    category: 观点评论
+    sourceWeight: 0.8
+  - id: tieba-official
+    name: 贴吧授权接口
+    adapter: tieba
+    type: official_api
+    url: https://tieba.baidu.com
+    platform: 论坛
+    region: unknown
+    enabled: false
+    requiredEnv:
+      - TIEBA_API_URL
+      - TIEBA_API_TOKEN
+    publisherGroup: tieba
+    category: 综合新闻
+    sourceWeight: 0.6
